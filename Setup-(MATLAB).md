@@ -2,6 +2,7 @@
 
 Download the mltbx file from the [DataJoint GitHub](https://github.com/datajoint/datajoint-matlab/releases/tag/v3.3.2) then execute the file. The dependencies will be installed via prompt in the command window the first time you run DJ.
 
+
 ## Install pipeline files
 
 ### Option 1 (Contributors)
@@ -19,6 +20,7 @@ after replacing YOUR_USERNAME with your GitHub username.
 ### Option 2 (Users)
 
 If you simply want to access data stored in the database, but neither plan to make changes to nor stay updated with new versions of the pipeline, then you can simply download the [main repository](https://github.com/ZuckermanBrain/datajoint-churchland) and add the contents to your file path.
+
 
 ## Connect to the remote (U19) database server
 
