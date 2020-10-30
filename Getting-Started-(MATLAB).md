@@ -27,10 +27,10 @@ You can download the pipeline files and stay up to date with new releases using 
 From the MATLAB command window, enter the following commands:
 ```Matlab
 >> setenv('DJ_HOST', 'HOST_ADDRESS')
->> setenv('DJ_USER', 'YOUR_UNI')
+>> setenv('DJ_USER', 'USERNAME')
 >> setenv('DJ_PASS', 'PASSWORD')
 ```
-after replacing HOST_ADDRESS and PASSWORD with the database address and password (acquire from the lab admin) and YOUR_UNI with your Columbia uni.
+after replacing HOST_ADDRESS, USERNAME and PASSWORD with the database address, your username and password (acquire from the lab admin).
     
 Verify the connection status by entering
 ```Matlab
