@@ -1,5 +1,5 @@
 #### Equipment
-[[https://github.com/ZuckermanBrain/datajoint-churchland/blob/master/images/equipment_erd.png|alt=octocat]]
+![](https://github.com/ZuckermanBrain/datajoint-churchland/blob/master/images/equipment_erd.png)
 
 #### Lab
 [[https://github.com/ZuckermanBrain/datajoint-churchland/blob/master/images/lab_erd.png|alt=octocat]]
