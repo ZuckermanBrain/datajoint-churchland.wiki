@@ -37,10 +37,10 @@ You can download the pipeline files and stay up to date with new releases using 
 Copy the file `.env_template` and rename it as `.env`. Then, open the file in your favorite text editor and update the lines
 ```
 DJ_HOST="HOST_ADDRESS"
-DJ_USER="YOUR_UNI"
+DJ_USER="USERNAME"
 DJ_PASS="PASSWORD"
 ```
-by replacing HOST_ADDRESS and PASSWORD with the database address and password (acquire from the lab admin) and YOUR_UNI with your Columbia uni. This environment file specifies the credentials. You can move this file to an /env directory under datajoint-churchland. Git will ignore these files.
+by replacing HOST_ADDRESS, USERNAME and PASSWORD with the database address, your username and password (acquire from the lab admin). This environment file specifies the credentials. You can move this file to an /env directory under datajoint-churchland. Git will ignore these files.
 
 ## 4. Query the database
 
