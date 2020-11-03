@@ -47,10 +47,12 @@ _Optional_: Check that it worked. If so, the following commands should produce t
 ### 6. Configure OS X to read your key passphrase from the keychain
 Open the file “config” in your local ~/.ssh directory and add the following lines:
 ```
-Host *u19motor.zi.columbia.edu
-   AddKeysToAgent yes
-   UseKeychain yes
-   IdentityFile ~/.ssh/u19_rsa
+Host datajoint-dev.u19motor.zi.columbia.edu
+  Hostname datajoint-dev.u19motor.zi.columbia.edu
+  User <YOUR_UNI>
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/u19_rsa
 ```
 
 ### 7. Test the configuration
@@ -58,4 +60,4 @@ You should now be able to ssh onto the server without entering a password. Try
 ```console
 [local] ssh <YOUR_UNI>@datajoint-dev.u19motor.zi.columbia.edu
 ```
-to ensure that it worked.
+to ensure that it worked. The configuration lines in the previous step can be duplicated in the config file and the host addresses updated on the first and second lines to configure logins to the other U19 nodes.
