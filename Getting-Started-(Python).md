@@ -42,6 +42,12 @@ DJ_PASS="PASSWORD"
 ```
 by replacing HOST_ADDRESS, USERNAME and PASSWORD with the database address, your username and password (acquire from the lab admin). This environment file specifies the credentials. You can move this file to an /env directory under datajoint-churchland. Git will ignore these files.
 
+You may also wish to create an isolated copy of the development pipeline. By adding the line
+```
+MODE="PREFIX"
+```
+to your env file, all schema names will be prepended with "PREFIX_" when imported. By choosing a unique prefix (e.g., your UNI), this will allow you to add, delete, or drop tables without interfering with other users. 
+
 ## 4. Query the database
 
 You can import a schema with
