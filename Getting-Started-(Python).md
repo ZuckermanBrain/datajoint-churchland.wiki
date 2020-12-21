@@ -1,8 +1,8 @@
 ## 1. Create a virtual environment
 
-To create and activate an Anaconda environment (e.g., called "datajoint"), launch the terminal and enter
+Create and activate an Anaconda environment (e.g., called "datajoint") with python 3.8 by launching the terminal and entering
 ```console
-$ conda create -n datajoint python
+$ conda create -n datajoint python=3.8
 $ conda activate datajoint
 ```
 
@@ -29,7 +29,7 @@ You can download the pipeline files and stay up to date with new releases using 
 
 * _Install an editable copy of the pipeline_. From within a jupyter notebook, run
     ```python
-    !{sys.executable} -m pip install PATH/TO/datajoint-churchland
+    !{sys.executable} -m pip install -e PATH/TO/datajoint-churchland
     ```
 
 ## 3. Setup environment variables
